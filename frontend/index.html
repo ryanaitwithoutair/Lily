@@ -1,0 +1,31 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>LILY AI Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+  <div class="avatar-container">
+    <div class="avatar" id="avatar">
+      <img src="cat.png" id="face" />
+      <div class="eyes">
+        <span class="eye left"></span>
+        <span class="eye right"></span>
+      </div>
+      <div class="mouth" id="mouth"></div>
+    </div>
+    <h1>LILY</h1>
+    <p>Click the mic 🎙️ to talk</p>
+  </div>
+
+  <div class="input-area">
+    <button id="micButton" onclick="startVoice()">🎙️</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
