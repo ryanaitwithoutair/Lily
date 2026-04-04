@@ -250,7 +250,7 @@ MIT License - see LICENSE file
 
 - Issues: GitHub Issues
 - Discussions: GitHub Discussions
-- Email: your.email@example.com
+- Email: aryan.tamhane.2011@gmail.com
 
 ## 🗺️ Roadmap
 
@@ -265,4 +265,4 @@ MIT License - see LICENSE file
 
 ---
 
-**Made with ❤️ for productivity enthusiasts**
+
